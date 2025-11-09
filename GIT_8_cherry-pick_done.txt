@@ -1,0 +1,10 @@
+* ea5ac56 (HEAD -> main) GIT_8: commit do cherry-pick na test
+* e0afaf8 GIT_8: zapis historii po rebase (squash 2 commitów)
+* d9c2da7 GIT_8: drugi commit do scalenia
+* 6ef7fcd GIT_8: stan przed rebase
+* 57e3997 GIT_8: przywrócono stash i zapisano listę po pop
+* e1d30a5 GIT_8: diff między dwoma ostatnimi commitami (test)
+* 582189c GIT_8: zmiana w README na test
+* 3e11e77 GIT_8: log repo na gałęzi test
+* 97463f9 GIT_8: stash list na main
+* 5b08dad (origin/main) Init: start repo for GIT_8
