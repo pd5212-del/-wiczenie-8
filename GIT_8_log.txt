@@ -1,0 +1,2 @@
+* 97463f9 (HEAD -> test, main) GIT_8: stash list na main
+* 5b08dad (origin/main) Init: start repo for GIT_8
