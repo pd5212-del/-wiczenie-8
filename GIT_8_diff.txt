@@ -1,0 +1,8 @@
+diff --git a/README.md b/README.md
+index beed1db..1f89739 100644
+--- a/README.md
++++ b/README.md
+@@ -1 +1,3 @@
+ # Repo ćwiczeniowe GIT_8
++
++Zmiana tylko na gałęzi test (GIT_8).
