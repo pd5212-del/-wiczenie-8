@@ -1,1 +1,2 @@
 Stan przed rebase
+Druga zmiana do połączenia
